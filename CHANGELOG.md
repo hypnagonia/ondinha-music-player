@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.1.0
+## 1.1.1
 
 - The next song is opened ahead of time, so moving to it is instant.
 - Uses no CPU while paused, hidden or minimised.
