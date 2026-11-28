@@ -35,6 +35,9 @@ echo "Built $APP ($(du -sh "$APP" | cut -f1))"
 if [ "${1:-}" = "install" ]; then
   rm -rf "/Applications/Ondinha Player.app"
   cp -R "$APP" /Applications/
-  /System/Library/Frameworks/CoreServices.framework/Frameworks/LaunchServices.framework/Support/lsregister -f "/Applications/Ondinha Player.app"
+  LSR=/System/Library/Frameworks/CoreServices.framework/Frameworks/LaunchServices.framework/Support/lsregister
+  # Only the installed copy should handle audio files, not the one in build/.
+  "$LSR" -u "$PWD/$APP" 2>/dev/null || true
+  "$LSR" -f "/Applications/Ondinha Player.app"
   echo "Installed to /Applications/Ondinha Player.app"
 fi
