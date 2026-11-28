@@ -1,40 +1,54 @@
-<p align="center"><img src="Resources/logo.png" width="120" alt="Ondinha"></p>
+<p align="center"><img src="Resources/logo.png" width="110" alt="Ondinha"></p>
 
 <h1 align="center">Ondinha Player</h1>
 
-<p align="center">A tiny, fast audio player for macOS: WAV, MP3, AIFF, M4A, FLAC.</p>
+<p align="center">A simple, fast music player for Mac.<br>Double-click a song and it plays.</p>
 
 <p align="center"><img src="docs/screenshot.png" width="480" alt="Ondinha Player"></p>
 
-- **Light**: native AppKit + AVFoundation, ~1 MB app, no dependencies, launches instantly
-- Opens files by double-click in Finder, drag & drop onto the window, or `⌘O` (files or whole folders)
-- Media keys, Control Center and Now Playing support
-- Reads title and artist tags
+## Download
 
-## Install
+1. Download the **OndinhaPlayer** zip from the [latest release](https://github.com/hypnagonia/ondinha-music-player/releases/latest).
+2. Open the zip and drag **Ondinha Player** into your **Applications** folder.
+3. The first time, **right-click** the app and choose **Open**. (macOS asks once because the app isn't from the App Store.)
+
+Works on macOS 12 Monterey or newer, on both Apple Silicon and Intel Macs.
+
+## Play music
+
+- **Double-click** a song in Finder,
+- **drag** songs or a whole folder onto the window,
+- or press **⌘O**.
+
+Plays **MP3, WAV, FLAC, AIFF and M4A**.
+
+## Make it your default player
+
+In the menu bar choose **Ondinha Player → Make Ondinha Player the Default** and confirm.
+Now every song you double-click opens in Ondinha Player.
+
+## Keyboard
+
+| Key | What it does |
+|---|---|
+| Space | Play / Pause |
+| ← → | Skip back / forward 5 seconds |
+| ↑ ↓ | Volume |
+| ⌘← ⌘→ | Previous / next song |
+
+Your keyboard's media keys (⏯ ⏭) and Control Center work too.
+
+---
+
+<details>
+<summary>For developers: build from source</summary>
 
 ```sh
 git clone https://github.com/hypnagonia/ondinha-music-player.git
 cd ondinha-music-player
-./build.sh install      # builds and copies to /Applications
+./build.sh install
 ```
 
-Only the Xcode Command Line Tools are needed (`xcode-select --install`). Requires macOS 12+.
+Needs only the Xcode Command Line Tools (`xcode-select --install`).
 
-Or download the zip from [Releases](../../releases). The app is not notarized, so on first launch right-click → Open
-(or run `xattr -dr com.apple.quarantine "/Applications/Ondinha Player.app"`).
-
-## Make it the default player
-
-Menu **Ondinha Player → Make Ondinha Player the Default**, or in Finder: Get Info on an audio file → Open with →
-Ondinha Player → Change All.
-
-## Keys
-
-| Key | Action |
-|---|---|
-| `Space` | Play / pause |
-| `←` `→` | Seek 5 s |
-| `↑` `↓` | Volume |
-| `⌘←` `⌘→` | Previous / next track |
-| `⌘O` | Open |
+</details>
