@@ -1,6 +1,7 @@
 import AppKit
 
 /// Ondinha's colours and logo.
+@MainActor
 enum Brand {
     /// The logo's rainbow, outer band to inner.
     static let wave = [rgb(0x65BCFB), rgb(0xC663E7), rgb(0xE94766), rgb(0xFCA236), rgb(0xFCDE73)]
